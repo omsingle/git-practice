@@ -2,3 +2,5 @@ Version 1
 Developer 2 change
 Remote developer change
 Main update
+Rebase feature
+8a675ae (Add rebase feature)
