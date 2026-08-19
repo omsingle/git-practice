@@ -4,3 +4,4 @@ Remote developer change
 Main update
 Rebase feature
 8a675ae (Add rebase feature)
+Jenkins automatic CI test
